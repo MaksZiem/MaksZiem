@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="144" viewBox="0 0 1280 144" role="img" aria-label="AI Agent Platform">
+  <style>
+    .wait { transform-box: fill-box; transform-origin: center; animation: wait 2.4s ease-out infinite; }
+    @keyframes wait { from { transform: scale(1); opacity: 0.7; } to { transform: scale(1.7); opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .wait { animation: none; opacity: 0; } }
+  </style>
+  <rect width="1280" height="144" rx="16" fill="#3d6ee0"/>
+  <text x="48" y="89" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="50" font-weight="700" letter-spacing="-0.5" fill="#ffffff">AI Agent Platform</text>
+  <g fill="none" stroke="#ffffff" stroke-width="4">
+    <path d="M760 72H1090"/>
+    <path d="M1118 72H1172" stroke-opacity="0.6" stroke-dasharray="8 8"/>
+  </g>
+  <g fill="#ffffff">
+    <circle cx="760" cy="72" r="24"/>
+    <circle cx="870" cy="72" r="24"/>
+    <circle cx="980" cy="72" r="24"/>
+  </g>
+  <g fill="none" stroke="#3d6ee0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M750 73l7 7 13-15"/>
+    <path d="M860 73l7 7 13-15"/>
+    <path d="M970 73l7 7 13-15"/>
+  </g>
+  <circle class="wait" cx="1090" cy="72" r="28" fill="none" stroke="#ffd166" stroke-width="4"/>
+  <circle cx="1090" cy="72" r="28" fill="#ffd166"/>
+  <path d="M1083 61V83M1097 61V83" stroke="#1d3a80" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="1196" cy="72" r="22" fill="none" stroke="#ffffff" stroke-opacity="0.6" stroke-width="4"/>
+</svg>
